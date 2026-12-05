@@ -6,6 +6,9 @@
 [![License](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
 [![Awesome Go](https://raw.githubusercontent.com/floatdrop/awesome-go/main/badges/floatdrop--grpcproc.svg)](https://floatdrop.github.io/awesome-go/#floatdrop--grpcproc)
 
+> [!CAUTION]
+> This project is superseded by [braid.services](https://braid.services/).
+
 Erlang-style processes for Go over gRPC.
 
 A process is a goroutine with a typed mailbox and an address any node in the
